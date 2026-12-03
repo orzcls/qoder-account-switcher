@@ -1,0 +1,15 @@
+/dist/
+/NVIDIA Corporation/
+/.qoder/
+/snaps/
+/profiles/
+*.dat
+*.sqlite*
+*.db*
+*.log
+*.tmp
+*.qswitch-tmp
+*.state.json
+meta.json
+.env
+.env.*
